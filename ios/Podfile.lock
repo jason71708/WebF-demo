@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - webf (0.14.0):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - webf (from `.symlinks/plugins/webf/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  webf:
+    :path: ".symlinks/plugins/webf/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  webf: 99fb96cce3174e91eb9c84e626ad3cb0d2d753db
+
+PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
+
+COCOAPODS: 1.16.2
